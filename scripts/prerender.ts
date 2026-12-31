@@ -13,6 +13,7 @@ import { REPO_URL, SITE_NAME, SITE_URL, DISCLAIMER } from "../src/config";
 import { LOCALES, LOCALE_CODES, TRANSLATED_LOCALES, localeOf } from "../src/i18n";
 
 const OUT_DIR = resolve(process.env.OUT_DIR || "dist");
+await (await import("node:fs/promises")).symlink(".", resolve(OUT_DIR, "passport-photo-maker")).catch(() => {});
 
 const escapeHtml = (s: string) =>
   s
