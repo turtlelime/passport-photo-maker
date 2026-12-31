@@ -1,0 +1,24 @@
+name: Publish site 8
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - name: Trim prerendered routes
+        run: |
+          set -eux
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          du -sh .; find . -path ./.git -prune -o -type f -print | wc -l
+          find . -path ./.git -prune -o -type f -name '*.html' ! -path './index.html' ! -path './404.html' -print -delete | wc -l
+          find . -depth -type d -empty ! -path './.git*' -delete || true
+          du -sh .; find . -path ./.git -prune -o -type f -print | wc -l; ls -la
+          git add -A
+          git commit -m 'Trim prerendered routes for Pages' || echo no-changes
+          git push origin HEAD:gh-pages
