@@ -1,0 +1,23 @@
+name: Publish site 9
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - name: Remove nested build folders
+        run: |
+          set -eux
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          du -sh . dist node_modules 2>/dev/null || true
+          rm -rf dist node_modules
+          du -sh .; find . -path ./.git -prune -o -type f -print | wc -l; ls -la
+          git add -A
+          git commit -m 'Remove nested build folders from Pages' || echo no-changes
+          git push origin HEAD:gh-pages
