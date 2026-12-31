@@ -1,0 +1,2384 @@
+{
+ "name": "Passport Photo Maker passport, visa and ID photo requirements",
+ "license": "MIT",
+ "licenseUrl": "https://opensource.org/license/mit",
+ "homepage": "https://turtlelime.github.io/passport-photo-maker/documents/",
+ "repository": "https://github.com/turtlelime/passport-photo-maker",
+ "lastChecked": "2026-09-28",
+ "note": "Passport Photo Maker is an independent open-source project, not affiliated with or endorsed by any government or passport office. Photo rules change; check the issuing authority’s current rules. Every entry cites the issuing authority's page and the date it was checked; re-check the source before relying on a number.",
+ "documents": [
+  {
+   "id": "us-passport",
+   "name": "US passport",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Home photos are accepted, but not selfies: have someone else take it or use a tripod. Print on photo-quality paper.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "paper": "photo-quality paper"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Color photo taken within the last 6 months.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Face the camera, neutral expression or natural smile, both eyes open.",
+    "Eyeglasses are not accepted, except rarely for a medical reason with a statement.",
+    "No filters, retouching, software or AI changes to the photo.",
+    "No uniforms; hats and head coverings only for religious or medical reasons."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.state.gov/content/travel/en/passports/how-apply/photos.html",
+     "title": "U.S. Passport Photos (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://fam.state.gov/FAM/08FAM/08FAM040201.html",
+     "title": "8 FAM 402.1 Passport Photographs (fam.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "us passport photo",
+    "2x2 passport photo",
+    "passport photo size us",
+    "us passport photo requirements",
+    "passport photo 2x2 inches",
+    "print passport photo at home"
+   ]
+  },
+  {
+   "id": "us-passport-online",
+   "name": "US passport online renewal",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Upload the original, unedited camera file. Do not crop, resize or filter it, and do not photograph a printed photo.",
+   "digital": {
+    "minKB": 54,
+    "maxKB": 10000,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg",
+     "image/png",
+     "image/heic",
+     "image/heif"
+    ],
+    "originalOnly": true
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Accepted files: JPG, JPEG, PNG, HEIC or HEIF.",
+    "File size between 54 KB and 10 MB.",
+    "One color photo taken within the last 6 months.",
+    "Face the camera directly, head centered, both eyes open and visible.",
+    "No filters or retouching tools; no scan or photo of a printed photo."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.state.gov/content/travel/en/passports/how-apply/online-renewal-photo.html",
+     "title": "Uploading a Digital Photo (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://fam.state.gov/FAM/08FAM/08FAM040201.html",
+     "title": "8 FAM 402.1 Passport Photographs (fam.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "us passport online renewal photo",
+    "renew passport online photo",
+    "passport renewal photo upload",
+    "passport photo upload size",
+    "digital passport photo us"
+   ]
+  },
+  {
+   "id": "us-passport-card",
+   "name": "US passport card",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Same photo rules as the passport book. Someone else takes the photo, or use a tripod; no selfies.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "paper": "photo-quality paper"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Uniform or camouflage-style clothing is not accepted for passport books and cards.",
+    "Color photo taken within the last 6 months.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Eyeglasses are not accepted, except rarely for a medical reason.",
+    "No filters, retouching, software or AI changes to the photo."
+   ],
+   "sources": [
+    {
+     "url": "https://fam.state.gov/FAM/08FAM/08FAM040201.html",
+     "title": "8 FAM 402.1 Passport Photographs (fam.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://travel.state.gov/content/travel/en/passports/how-apply/photos.html",
+     "title": "U.S. Passport Photos (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "us passport card photo",
+    "passport card photo size",
+    "passport card photo requirements",
+    "2x2 passport card photo"
+   ]
+  },
+  {
+   "id": "us-visa",
+   "name": "US visa (DS-160)",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Upload a digital photo with the DS-160. If the upload fails, bring one printed 2x2 in photo with the confirmation page.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "copies": 1
+   },
+   "digital": {
+    "aspect": 1,
+    "minWidthPx": 600,
+    "minHeightPx": 600,
+    "maxWidthPx": 1200,
+    "maxHeightPx": 1200,
+    "maxKB": 240,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "headRatioMin": 0.5,
+    "headRatioMax": 0.69,
+    "eyeRatioMin": 0.56,
+    "eyeRatioMax": 0.69
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Digital image: JPEG, square, 600 to 1200 pixels per side, 240 kB or less.",
+    "Do not digitally enhance or alter the photo to change your appearance.",
+    "Head from top of hair to chin: 50% to 69% of image height.",
+    "Eye line: 56% to 69% of image height, measured from the bottom.",
+    "Photo taken within the last 6 months, showing your current appearance.",
+    "Eyeglasses are no longer allowed in new visa photos, except rare medical cases."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
+     "title": "Photo Requirements (travel.state.gov, visas)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/photo-composition-template.html",
+     "title": "Photo Composition Template (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html",
+     "title": "DS-160: Frequently Asked Questions (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "us visa photo",
+    "ds-160 photo",
+    "ds 160 photo requirements",
+    "us visa photo size",
+    "us visa photo 600x600",
+    "us visa photo 240 kb"
+   ]
+  },
+  {
+   "id": "dv-lottery",
+   "name": "Diversity Visa (DV) lottery",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "lottery",
+   "diy": "digital-only",
+   "diyNote": "Digital entry photo only; nothing is printed.",
+   "digital": {
+    "aspect": 1,
+    "widthPx": 600,
+    "heightPx": 600,
+    "maxKB": 240,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "headRatioMin": 0.5,
+    "headRatioMax": 0.69,
+    "eyeRatioMin": 0.56,
+    "eyeRatioMax": 0.69
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Digital image: JPEG, square, 600 x 600 pixels, 240 kB or less.",
+    "Entries with manipulated photos are ineligible; no digital enhancement.",
+    "Head from top of hair to chin: 50% to 69% of image height.",
+    "Eye line: 56% to 69% of image height, measured from the bottom.",
+    "Photo taken within the last 6 months, plain white or off-white background."
+   ],
+   "sources": [
+    {
+     "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html",
+     "title": "Diversity Visa Instructions (travel.state.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
+     "title": "Photo Requirements (travel.state.gov, visas)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "dv lottery photo",
+    "diversity visa photo",
+    "dv lottery photo size",
+    "dv lottery photo requirements",
+    "green card lottery photo",
+    "dv 2027 photo"
+   ]
+  },
+  {
+   "id": "us-green-card",
+   "name": "US green card application (I-485)",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "residence",
+   "diy": "yes",
+   "diyNote": "Form I-485 instructions ask for two identical printed photos: glossy thin paper, unmounted, unretouched. Some USCIS steps take the photo at a biometrics appointment instead.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "copies": 2,
+    "paper": "thin paper, glossy finish, unmounted"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Two identical color passport-style photos taken recently.",
+    "Photos must be unmounted and unretouched: no editing or digital enhancement.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Eye height from bottom of photo: 1 1/8 to 1 3/8 in.",
+    "Head bare unless headwear is required by your religious denomination.",
+    "Lightly print your name and A-Number on the back with pencil or felt pen."
+   ],
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf",
+     "title": "Instructions for Form I-485 (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.uscis.gov/i-765",
+     "title": "Form I-765 page, photo alert (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "green card photo",
+    "i-485 photo",
+    "i-485 passport photo requirements",
+    "adjustment of status photo",
+    "uscis photo 2x2"
+   ]
+  },
+  {
+   "id": "us-ead",
+   "name": "US work permit (EAD, I-765)",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "residence",
+   "diy": "yes",
+   "diyNote": "Form I-765 instructions ask for two identical printed photos: glossy thin paper, unmounted, unretouched.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "copies": 2,
+    "paper": "thin paper, glossy finish, unmounted"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Two identical color passport-style photos taken recently.",
+    "Photos must be unmounted and unretouched: no editing or digital enhancement.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Eye height from bottom of photo: 1 1/8 to 1 3/8 in.",
+    "Head bare unless headwear is required by your religious denomination.",
+    "Lightly print your name and A-Number on the back with pencil or felt pen."
+   ],
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf",
+     "title": "Instructions for Form I-765 (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.uscis.gov/i-765",
+     "title": "Form I-765 page, photo alert (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "ead photo",
+    "i-765 photo",
+    "work permit photo",
+    "employment authorization photo requirements",
+    "i-765 passport photo size"
+   ]
+  },
+  {
+   "id": "us-travel-document",
+   "name": "US advance parole / refugee travel document (I-131)",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "other",
+   "diy": "yes",
+   "diyNote": "Applies to Advance Parole, TPS travel authorization and Refugee Travel Document filings. A digital photo must come from a camera of at least 3.5 megapixels.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "copies": 2,
+    "paper": "thin paper, glossy finish, unmounted"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Two identical color passport-style photos taken recently.",
+    "Photos must be unmounted and unretouched.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Eye height from bottom of photo: 1 1/8 to 1 3/8 in.",
+    "A digital photo must come from a camera of at least 3.5 megapixels.",
+    "Lightly print your name and A-Number on the back with pencil or felt pen."
+   ],
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf",
+     "title": "Instructions for Form I-131 (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.uscis.gov/i-131",
+     "title": "Form I-131 page (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "i-131 photo",
+    "advance parole photo",
+    "refugee travel document photo",
+    "travel document photo requirements",
+    "i-131 passport photo size"
+   ]
+  },
+  {
+   "id": "us-naturalization",
+   "name": "US naturalization (N-400)",
+   "country": "United States",
+   "countryCode": "US",
+   "kind": "citizenship",
+   "diy": "no",
+   "diyNote": "Most N-400 applicants inside the US do not send photos: USCIS takes the photo at the biometrics appointment. Applicants abroad (certain military and overseas categories) send two printed photos.",
+   "print": {
+    "widthMm": 50.8,
+    "heightMm": 50.8,
+    "headMinMm": 25.4,
+    "headMaxMm": 34.925,
+    "eyeMinMm": 28.575,
+    "eyeMaxMm": 34.925,
+    "copies": 2,
+    "paper": "thin paper, glossy finish, unmounted"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Photos are required only for applicants filing from outside the United States.",
+    "Two identical color passport-style photos taken recently, unmounted and unretouched.",
+    "Head from top of hair to chin: 1 to 1 3/8 in.",
+    "Eye height from bottom of photo: 1 1/8 to 1 3/8 in.",
+    "USCIS may later ask for physical photos after filing."
+   ],
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/sites/default/files/document/forms/n-400instr.pdf",
+     "title": "Instructions for Form N-400 (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.uscis.gov/n-400",
+     "title": "Form N-400 page (uscis.gov)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "n-400 photo",
+    "naturalization photo",
+    "citizenship application photo",
+    "n-400 passport photo requirements"
+   ]
+  },
+  {
+   "id": "in-passport",
+   "name": "India passport (applied in India)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "No photo is needed at a Passport Seva Kendra or Post Office PSK; the photo is taken there. Only District Passport Cell, speed-post or citizen-service-centre submissions take a printed photo.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "copies": 1,
+    "paper": "good quality photo paper, continuous-tone print"
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Printed photo is only for DPC, speed-post or CSC submissions; not needed at a PSK or POPSK.",
+    "Printed photo size: 4.5 cm high by 3.5 cm wide, colour, one photo.",
+    "Computer prints are not accepted; use a photo-paper print.",
+    "Both ears and full face visible, natural expression, eyes open.",
+    "Head coverings only for religious reasons, with the face clearly visible.",
+    "Children under 4: colour photo 45 mm by 35 mm, face 80 to 85 percent, white background."
+   ],
+   "sources": [
+    {
+     "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+     "title": "Passport application form instruction booklet (Passport Seva)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+     "title": "Guidelines for capturing photographs for minors below 4 years (Passport Seva)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "indian passport photo size",
+    "passport size photo 35x45 mm",
+    "india passport photo requirements",
+    "passport seva photo",
+    "baby passport photo india"
+   ]
+  },
+  {
+   "id": "in-passport-abroad",
+   "name": "India passport and consular services (applied abroad)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Printed photo, ideally from a professional studio; ordinary-printer and Polaroid prints are unsuitable. Missions differ (some list 35 x 35 mm), so check your mission or visa-centre checklist.",
+   "print": {
+    "widthMm": 51,
+    "heightMm": 51,
+    "headMinMm": 35,
+    "headMaxMm": 40,
+    "paper": "thin photo paper, continuous-tone print"
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Colour photo, 2 x 2 in (51 x 51 mm), full face, front view, eyes open.",
+    "Head from top of hair to chin: 1.4 to 1.6 in (35 to 40 mm).",
+    "Do not retouch, enhance or soften the photo.",
+    "No tinted or dark glasses; avoid glare on eyeglasses.",
+    "Head coverings only for religious reasons, with the face clearly shown.",
+    "Photo must show both ears, neck and shoulders and no shadows."
+   ],
+   "sources": [
+    {
+     "url": "https://www.cgisf.gov.in/content/1553603117PHOTO_GUIDELINES.pdf",
+     "title": "Photo specification and guidelines (Consulate General of India, San Francisco)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "indian passport renewal photo usa",
+    "india passport photo 2x2 inch",
+    "51x51 mm passport photo",
+    "vfs india passport photo",
+    "indian consulate passport photo size"
+   ]
+  },
+  {
+   "id": "in-oci",
+   "name": "India OCI card (online upload)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "residence",
+   "diy": "digital-only",
+   "digital": {
+    "minWidthPx": 200,
+    "minHeightPx": 200,
+    "maxWidthPx": 900,
+    "maxHeightPx": 900,
+    "aspect": 1,
+    "maxKB": 200,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "plain light colour (not white)"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Square photo, JPEG or JPG, at most 200 KB.",
+    "200 x 200 to 900 x 900 pixels.",
+    "Plain light-coloured background, not white, and no border.",
+    "Head and shoulders, full face, in the middle of the frame.",
+    "Where a physical print is asked for: at least 51 x 51 mm, face covering 80 percent."
+   ],
+   "sources": [
+    {
+     "url": "https://ociservices.gov.in/onlineOCI/faq",
+     "title": "OCI FAQ: photograph and signature (ociservices.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "oci photo requirements",
+    "oci photo size in pixels",
+    "oci card photo upload",
+    "oci photo 200kb",
+    "oci photo resize"
+   ]
+  },
+  {
+   "id": "in-evisa",
+   "name": "India e-Visa (online upload)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "visa",
+   "diy": "digital-only",
+   "digital": {
+    "aspect": 1,
+    "minKB": 10,
+    "maxKB": 1024,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "plain light colour",
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "JPEG, 10 KB to 1 MB; height and width must be equal.",
+    "Full face, front view, eyes open and without spectacles.",
+    "Centre the head and show it from top of hair to chin.",
+    "No shadows on the face or background, and no borders.",
+    "Regular visa applications use different limits: 10 to 300 KB and 350 to 1000 px."
+   ],
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Indian e-Visa: instructions and photo requirements (indianvisaonline.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "indian e visa photo requirements",
+    "india evisa photo size",
+    "india visa photo upload 1mb",
+    "india e-visa photo resize",
+    "indian visa photo square"
+   ]
+  },
+  {
+   "id": "in-visa",
+   "name": "India regular visa (online upload)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "visa",
+   "diy": "digital-only",
+   "digital": {
+    "minWidthPx": 350,
+    "minHeightPx": 350,
+    "maxWidthPx": 1000,
+    "maxHeightPx": 1000,
+    "aspect": 1,
+    "minKB": 10,
+    "maxKB": 300,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "plain light colour",
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "JPEG, 10 KB to 300 KB; height and width must be equal.",
+    "350 x 350 to 1000 x 1000 pixels.",
+    "Full face, front view, eyes open; centre the head in the frame.",
+    "Full head from top of hair to chin."
+   ],
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/visa/instruction.html",
+     "title": "Instructions for regular visa application (indianvisaonline.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://indianvisaonline.gov.in/visa/VSS_IMAGE.pdf",
+     "title": "Online visa photo upload process (indianvisaonline.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "indian visa photo size",
+    "india visa photo 350x350",
+    "indian visa photo requirements online",
+    "india visa photo 300kb"
+   ]
+  },
+  {
+   "id": "in-ssc",
+   "name": "SSC exam application (CGL, CHSL)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "exam-form",
+   "diy": "no",
+   "diyNote": "The 2026 CGL and CHSL applications capture the photo live and reject a photo of an existing photo. Guides that quote 20 to 50 KB uploads are out of date.",
+   "background": {
+    "colors": [
+     "plain"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Photo is captured live through webcam or phone during the application.",
+    "Photographing an existing photo gets the application rejected.",
+    "No cap, mask or glasses; use good light and a plain background.",
+    "Your look on exam day should match the captured photo.",
+    "Signature is a separate JPEG upload of 10 to 20 KB."
+   ],
+   "sources": [
+    {
+     "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf",
+     "title": "Combined Graduate Level Examination 2026 notice (ssc.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
+     "title": "Combined Higher Secondary Level Examination 2026 notice (ssc.gov.in)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "ssc photo size",
+    "ssc cgl photo size kb",
+    "ssc photo 20kb to 50kb",
+    "ssc live photo",
+    "ssc chsl photo requirements"
+   ]
+  },
+  {
+   "id": "in-upsc",
+   "name": "UPSC exam application (photo upload)",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "exam-form",
+   "diy": "yes",
+   "diyNote": "The form also asks for a live photo captured in the application.",
+   "digital": {
+    "minKB": 20,
+    "maxKB": 200,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Colour JPG, 20 to 200 KB, saved with the file name photo.",
+    "Face covers at least 75 percent of the photo area.",
+    "Frontal view, head centred, both ears visible, eyes open.",
+    "No dark background, uniform or dark glasses; no shadows.",
+    "Signature is separate: JPG, 20 to 100 KB, 350 to 500 pixels."
+   ],
+   "sources": [
+    {
+     "url": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf",
+     "title": "Instructions for uploading photo and signature (UPSC)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.upsc.gov.in/sites/default/files/ExamNotifi_CAPF_AC_Exam_2026_Eng_20022026.pdf",
+     "title": "CAPF (AC) Examination 2026 notice (UPSC)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "upsc photo size",
+    "upsc photo signature size kb",
+    "upsc photo 20kb to 200kb",
+    "upsc photo 75 percent face",
+    "upsc cse photo upload"
+   ]
+  },
+  {
+   "id": "in-neet-ug",
+   "name": "NEET (UG) application photo",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "exam-form",
+   "diy": "yes",
+   "diyNote": "The application also asks for a live photo taken with your webcam or phone, so an uploaded file is not the only photo.",
+   "digital": {
+    "minKB": 10,
+    "maxKB": 200,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "JPG or JPEG, 10 to 200 KB, colour or black and white.",
+    "About 80 percent of the image should be your face, ears included, no mask.",
+    "Photo must be recent: taken after 1 January 2026 for the 2026 exam.",
+    "Signature is separate: JPG or JPEG, 10 to 100 KB."
+   ],
+   "sources": [
+    {
+     "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+     "title": "Information Bulletin NEET (UG) 2026 (NTA)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "neet photo size",
+    "neet photo size in kb",
+    "neet ug photo requirements",
+    "neet photo 10kb to 200kb",
+    "nta photo signature size"
+   ]
+  },
+  {
+   "id": "in-jee-main",
+   "name": "JEE (Main) application photo",
+   "country": "India",
+   "countryCode": "IN",
+   "kind": "exam-form",
+   "diy": "yes",
+   "diyNote": "The application also asks for a live photo taken with your webcam or phone, so an uploaded file is not the only photo.",
+   "digital": {
+    "minKB": 10,
+    "maxKB": 200,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "JPG or JPEG, 10 to 200 KB, colour.",
+    "About 80 percent of the image should be your face, ears included, no mask.",
+    "Photo must be recent, in colour, and clearly legible.",
+    "Signature is separate: JPG or JPEG, 10 to 100 KB."
+   ],
+   "sources": [
+    {
+     "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/11/202511021649722475.pdf",
+     "title": "Information Bulletin JEE (Main) 2026 (NTA)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "jee main photo size",
+    "jee main photo size in kb",
+    "jee main photo requirements",
+    "jee main photo 10kb to 200kb"
+   ]
+  },
+  {
+   "id": "pk-passport",
+   "name": "Pakistan passport (applied in Pakistan)",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "At a Regional Passport Office the staff capture your photo with your application data; you do not bring one.",
+   "background": {
+    "colors": [],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Photo is captured at the passport office during the application.",
+    "Overseas online renewal is a different route with its own upload rules."
+   ],
+   "sources": [
+    {
+     "url": "https://dgip.gov.pk/passport/process.php",
+     "title": "Passport application process (DGI&P)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "pakistan passport photo size",
+    "pakistan passport photo requirements",
+    "pakistan e passport photo"
+   ]
+  },
+  {
+   "id": "pk-passport-online",
+   "name": "Pakistan passport online renewal (overseas)",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "You capture and upload the photo yourself. Do not crop a larger picture or edit it in software; upload the untouched camera file.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45
+   },
+   "digital": {
+    "maxKB": 5000,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "originalOnly": true
+   },
+   "background": {
+    "colors": [
+     "plain"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Photo size 45 mm high by 35 mm wide.",
+    "Digital file up to 5 MB.",
+    "Do not use a photo cut down from a larger picture.",
+    "Do not edit the photo in software such as Photoshop."
+   ],
+   "sources": [
+    {
+     "url": "https://onlinemrp.dgip.gov.pk/photo-requirements",
+     "title": "Photograph requirements (Online Passport Renewal, DGI&P)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "pakistan online passport renewal photo",
+    "pakistan passport photo size 35x45",
+    "onlinemrp photo requirements",
+    "pakistan passport photo 5mb"
+   ]
+  },
+  {
+   "id": "pk-visa",
+   "name": "Pakistan online visa (photo upload)",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "kind": "visa",
+   "diy": "yes",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45
+   },
+   "digital": {
+    "maxKB": 350,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "aspect": 0.7777777777777778
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "JPG up to 350 KB.",
+    "Photo size 45 mm high by 35 mm wide, in colour.",
+    "Close-up of head and top of shoulders; face takes 70 to 80 percent of the photo.",
+    "Face the camera, both face edges visible, no shadows, flash reflections or red eye.",
+    "No glasses; head coverings allowed if the face from chin to forehead is clear."
+   ],
+   "sources": [
+    {
+     "url": "https://visa.nadra.gov.pk/photograph-guide/",
+     "title": "Photograph guide (Pakistan Online Visa System, NADRA)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "pakistan visa photo size",
+    "pakistan online visa photo requirements",
+    "pakistan visa photo 35x45",
+    "pakistan visa photo 350kb",
+    "nadra visa photo"
+   ]
+  },
+  {
+   "id": "pk-nicop",
+   "name": "Pakistan NICOP / POC (NADRA online photo)",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "kind": "id-card",
+   "diy": "yes",
+   "digital": {
+    "maxKB": 350,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "plain",
+     "white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Photo up to 350 KB.",
+    "Not older than 6 months; black and white is not accepted.",
+    "Original file without filters or layers, not altered in any way.",
+    "No hats, artificial lenses or glasses; no shadows or hair across the eyes.",
+    "Head coverings allowed if the whole face, including chin, is clearly visible."
+   ],
+   "sources": [
+    {
+     "url": "https://www.nadra.gov.pk/photo-uploading-capturing-guidelines/",
+     "title": "Photo uploading and capturing guidelines (NADRA)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "nicop photo requirements",
+    "nadra photo size",
+    "nadra photo upload guidelines",
+    "pak id photo 350kb"
+   ]
+  },
+  {
+   "id": "bd-passport",
+   "name": "Bangladesh e-passport",
+   "country": "Bangladesh",
+   "countryCode": "BD",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "No photo is attached to the e-passport form. Only applicants under 6 bring a lab-printed photo.",
+   "background": {
+    "colors": [
+     "grey (under-6 print only)"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "No photo is attached to or certified on the e-passport form.",
+    "Applicants under 6: 3R (4R size) lab print with a grey background."
+   ],
+   "sources": [
+    {
+     "url": "https://dip.gov.bd/site/page/6430d38b-e197-43ee-ad37-e5dc749cb626",
+     "title": "e-Passport application information (Department of Immigration and Passports)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "bangladesh e passport photo",
+    "bangladesh passport photo size",
+    "bangladesh passport photo requirements"
+   ]
+  },
+  {
+   "id": "bd-visa",
+   "name": "Bangladesh visa (online form photo)",
+   "country": "Bangladesh",
+   "countryCode": "BD",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "The online photo is optional. Missions may ask for printed photos too, for example two 2 x 2 in colour prints on white taken within 6 months (Los Angeles).",
+   "digital": {
+    "maxKB": 300,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "aspect": 0.7777777777777778
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Digital photo 45 mm by 35 mm, JPEG, at most 300 KB.",
+    "Photo upload is optional in the online form.",
+    "Print rules vary by mission; check the mission that handles your visa."
+   ],
+   "sources": [
+    {
+     "url": "https://visa.gov.bd/",
+     "title": "Bangladesh Online MRV Portal (visa.gov.bd)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://losangeles.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a9407",
+     "title": "Visa (Consulate General of Bangladesh, Los Angeles)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "bangladesh visa photo size",
+    "bangladesh online visa photo",
+    "bangladesh visa photo 300kb"
+   ]
+  },
+  {
+   "id": "np-passport",
+   "name": "Nepal e-passport",
+   "country": "Nepal",
+   "countryCode": "NP",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "The photo is taken live at the enrollment centre. Only newborns and children under 5 bring a printed photo.",
+   "background": {
+    "colors": [
+     "white (under-5 print only)"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Adults bring no photo; enrollment staff take it in real time.",
+    "Children under 5: passport-size 35 mm by 45 mm, plain white, no border."
+   ],
+   "sources": [
+    {
+     "url": "https://nepalpassport.gov.np/en/process/process-26",
+     "title": "Frequently asked questions (Department of Passports, Nepal)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "nepal passport photo size",
+    "nepal e passport photo requirements",
+    "nepal passport photo 35x45"
+   ]
+  },
+  {
+   "id": "lk-passport",
+   "name": "Sri Lanka passport",
+   "country": "Sri Lanka",
+   "countryCode": "LK",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "A digital photo is sent to the Department by an authorized photo studio or taken at its offices. Printed photos are not accepted.",
+   "background": {
+    "colors": [],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Photo must be taken within 6 months.",
+    "Studios send it online; no printed photo is needed for the application.",
+    "Eyes clearly visible without spectacles.",
+    "Caps and scarves allowed if forehead and ears are clearly visible, with no scarf shadow on the face."
+   ],
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+     "title": "General information on passports (Department of Immigration and Emigration)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.immigration.gov.lk/pages_e.php?id=49",
+     "title": "Instructions to registered photo studio owners (Department of Immigration and Emigration)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "sri lanka passport photo",
+    "sri lanka passport photo requirements",
+    "sri lanka passport digital photo studio"
+   ]
+  },
+  {
+   "id": "uk-passport",
+   "name": "UK passport (printed)",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Prints must look professionally printed and not cut down from a larger picture. A photo lab or booth is the safer route for paper forms.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 29,
+    "headMaxMm": 34,
+    "copies": 2,
+    "paper": "plain white photographic paper, no border"
+   },
+   "background": {
+    "colors": [
+     "cream",
+     "light grey"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Two identical prints for a paper application; no borders, creases or marks.",
+    "Taken in the last month, in colour.",
+    "Plain expression, mouth closed, eyes open, no shadows on face or behind you.",
+    "No glasses unless needed; never tinted, and no frame, glare or reflection over the eyes.",
+    "Photo must be unaltered by computer software.",
+    "Do not replace or change the background; removing marks or shadows may be tolerated at review."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gov.uk/photos-for-passports/photo-requirements",
+     "title": "Get a passport photo: printed photos (GOV.UK)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.gov.uk/government/publications/photographic-standards/photo-standards-accessible",
+     "title": "Photo standards: caseworker guidance (GOV.UK)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "uk passport photo size",
+    "uk passport photo 35x45",
+    "uk passport photo requirements",
+    "british passport photo print",
+    "hm passport office photo size"
+   ]
+  },
+  {
+   "id": "uk-passport-online",
+   "name": "UK passport (online upload)",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "kind": "passport",
+   "diy": "digital-only",
+   "diyNote": "Upload the original photo. The online service crops it, so do not crop or edit it yourself. A helper must take it; no selfies.",
+   "digital": {
+    "minWidthPx": 600,
+    "minHeightPx": 750,
+    "minKB": 50,
+    "maxKB": 10000,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg",
+     "image/png"
+    ],
+    "originalOnly": true
+   },
+   "background": {
+    "colors": [
+     "light-coloured",
+     "plain"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Do not crop your photo; include head, shoulders and upper body.",
+    "In colour, clear and in focus, unaltered by computer software.",
+    "Taken in the last month, with someone helping you take it.",
+    "Plain expression, mouth closed, eyes open and visible, no shadows on face or behind you."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gov.uk/photos-for-passports",
+     "title": "Get a passport photo: digital photos (GOV.UK)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.passport.service.gov.uk/help/photo-rules",
+     "title": "Rules for digital passport photos (GOV.UK)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "uk passport photo online",
+    "uk passport photo upload size",
+    "uk passport photo 600x750",
+    "digital passport photo uk"
+   ]
+  },
+  {
+   "id": "uk-visa",
+   "name": "UK visa or permission (UKVI photo)",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "kind": "visa",
+   "diy": "digital-only",
+   "diyNote": "For applications that ask you to upload a photo of your face. It can come from a phone or tablet; having someone else take it lowers the chance of rejection.",
+   "digital": {
+    "minWidthPx": 600,
+    "minHeightPx": 750,
+    "minKB": 50,
+    "maxKB": 6144,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "light-coloured",
+     "plain"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Vertical orientation; not mirrored or flipped.",
+    "Show head, shoulders and upper body, with nobody else in the photo.",
+    "Must not be altered by software or a filter; taken in a well-lit room.",
+    "Not a photo of another photo, and not the same photo as in your passport.",
+    "No shadows on face or behind you; try to have someone else take it."
+   ],
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission",
+     "title": "Take a photo of your face for a visa application or permission (GOV.UK)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "uk visa photo requirements",
+    "ukvi photo upload",
+    "uk visa photo size",
+    "uk evisa photo",
+    "brp photo requirements"
+   ]
+  },
+  {
+   "id": "schengen-visa",
+   "name": "Schengen visa",
+   "country": "Schengen area",
+   "countryCode": "EU",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Each consulate or visa centre sets its own rules, and some insist on professional prints. Check the one handling your application.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36
+   },
+   "background": {
+    "colors": [
+     "white",
+     "light grey"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Face is 70 to 80 percent of the photo, chin to crown, centred.",
+    "Recent photo, at most six months old; scans and photocopies are refused.",
+    "Even lighting: no shadows on face or background, no red eyes.",
+    "Neutral expression, mouth closed, looking straight into the camera.",
+    "Backgrounds vary: German missions ask for bright neutral grey, Italian ones for white."
+   ],
+   "sources": [
+    {
+     "url": "https://kuwait.diplo.de/resource/blob/2079290/153d98a9ab09f4702a0d796b5000a6f6/pdf-bio-photo-data.pdf",
+     "title": "Schengen visa photo instructions (German embassy)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://ambnairobi.esteri.it/wp-content/uploads/2026/05/IT-Schengen-Visa-TOURIST-EU-Checklist-2026-c.pdf",
+     "title": "Checklist for tourism Schengen visa (Italian embassy Nairobi)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "schengen visa photo",
+    "schengen visa photo size",
+    "schengen visa photo requirements",
+    "35x45 photo",
+    "schengen visa photo 35x45 mm"
+   ]
+  },
+  {
+   "id": "ie-passport",
+   "name": "Irish passport (printed)",
+   "country": "Ireland",
+   "countryCode": "IE",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Paper applications need prints on photo-quality paper. Colour is fine; the passport shows it in black and white.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "copies": 4,
+    "paper": "photo-quality paper, high resolution; back white and unglazed"
+   },
+   "background": {
+    "colors": [
+     "light grey",
+     "white",
+     "cream"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Size may run from 35 x 45 mm up to 38 x 50 mm.",
+    "Four identical prints, taken in the last six months.",
+    "Show head to mid torso with visible space around the head and shoulders.",
+    "No digital enhancements or changes; no ink marks or creases.",
+    "Neutral expression, mouth closed, no shadows on face or behind head."
+   ],
+   "sources": [
+    {
+     "url": "https://www.ireland.ie/en/dfa/passports/photo-guidelines/",
+     "title": "Photo guidelines for passports (Department of Foreign Affairs)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "irish passport photo size",
+    "irish passport photo requirements",
+    "ireland passport photo 35x45",
+    "irish passport photo print"
+   ]
+  },
+  {
+   "id": "ie-passport-online",
+   "name": "Irish passport (online upload)",
+   "country": "Ireland",
+   "countryCode": "IE",
+   "kind": "passport",
+   "diy": "digital-only",
+   "diyNote": "Take it at home with someone's help: no selfies and no zoom. A photo booth or shop can give you a code or file instead.",
+   "digital": {
+    "minWidthPx": 715,
+    "minHeightPx": 951,
+    "maxKB": 9000,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "light grey",
+     "white",
+     "cream"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "In colour, not a scan, and no compression artefacts or barrel distortion.",
+    "Must not be digitally enhanced or changed.",
+    "Taken in the last six months.",
+    "Show head to mid torso; the upload tool can rotate a sideways photo.",
+    "Glasses allowed if frames and glare do not cover the eyes."
+   ],
+   "sources": [
+    {
+     "url": "https://www.ireland.ie/en/dfa/passports/photo-guidelines/",
+     "title": "Photo guidelines for passports (Department of Foreign Affairs)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "irish passport photo online",
+    "irish passport online photo upload",
+    "ireland passport photo 715x951",
+    "passport online ireland photo requirements"
+   ]
+  },
+  {
+   "id": "de-passport",
+   "name": "German passport or ID card",
+   "country": "Germany",
+   "countryCode": "DE",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "Since 1 May 2025 the photo must be taken digitally at the authority or by a registered photo provider. Paper and home photos are not accepted.",
+   "background": {
+    "colors": [],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Applies to passports, ID cards and residence permit cards.",
+    "Providers send the photo to the authority through a secure cloud.",
+    "You get a printed Data Matrix code; the authority uses it to retrieve the photo.",
+    "Paper photos were accepted only in exceptional cases until 31 July 2025."
+   ],
+   "sources": [
+    {
+     "url": "https://www.bmi.bund.de/SharedDocs/kurzmeldungen/DE/2025/04/neue-passbilder.html",
+     "title": "Vereinfachte Ausweisbeantragung ab Mai 2025 (BMI)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/moderne-verwaltung/reisepass/biometrie/09-kein-papier-passbild.html",
+     "title": "Ab wann kein Papier-Passbild mehr? (BMI)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "passbild digital 2025",
+    "german passport photo",
+    "biometrisches passbild",
+    "german passport photo requirements 2025",
+    "passfoto reisepass digital"
+   ]
+  },
+  {
+   "id": "fr-passport",
+   "name": "French passport",
+   "country": "France",
+   "countryCode": "FR",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "The photo must be taken by an authorised professional or in a booth using a system authorised by the Interior Ministry.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36,
+    "copies": 1
+   },
+   "background": {
+    "colors": [
+     "light blue",
+     "light grey"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "White backgrounds are not allowed; use a plain, light colour.",
+    "Photo at most six months old; only one photo is needed.",
+    "No shadows on face or background; colour photo strongly recommended.",
+    "Bare head, neutral expression, mouth closed, eyes open and visible.",
+    "Glasses optional; thin frames, and no tinted lenses or glare."
+   ],
+   "sources": [
+    {
+     "url": "https://www.service-public.fr/particuliers/vosdroits/F10619",
+     "title": "Quelle photo fournir pour un titre d'identité ? (Service-Public)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "photo passeport france",
+    "photo d'identité passeport norme",
+    "french passport photo size",
+    "photo passeport 35x45",
+    "french passport photo requirements"
+   ]
+  },
+  {
+   "id": "fr-id-card",
+   "name": "French national ID card",
+   "country": "France",
+   "countryCode": "FR",
+   "kind": "id-card",
+   "diy": "no",
+   "diyNote": "The photo must be taken by an authorised professional or in a booth using a system authorised by the Interior Ministry.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36,
+    "copies": 1
+   },
+   "background": {
+    "colors": [
+     "light blue",
+     "light grey"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "White backgrounds are not allowed; use a plain, light colour.",
+    "Photo at most six months old; only one photo is needed.",
+    "No shadows on face or background; colour photo strongly recommended.",
+    "Bare head, neutral expression, mouth closed, eyes open and visible.",
+    "Glasses optional; thin frames, and no tinted lenses or glare."
+   ],
+   "sources": [
+    {
+     "url": "https://www.service-public.fr/particuliers/vosdroits/F10619",
+     "title": "Quelle photo fournir pour un titre d'identité ? (Service-Public)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "photo carte d'identité",
+    "photo carte nationale d'identité norme",
+    "french id card photo",
+    "photo cni 35x45"
+   ]
+  },
+  {
+   "id": "nl-passport",
+   "name": "Dutch passport or ID card",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Nothing in the printed-photo rules says who must take it. Check with your municipality; many people use a photographer or booth. Head height is smaller than the usual 32 to 36 mm.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 26,
+    "headMaxMm": 30,
+    "paper": "high-quality, smooth photo paper, at least 400 dpi"
+   },
+   "background": {
+    "colors": [
+     "light grey",
+     "light blue",
+     "white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Face width 16 to 20 mm; head fully shown and centred.",
+    "Colour photo, at most six months old; black and white is not allowed.",
+    "Plain background in one even shade; no shadow on face or background.",
+    "Neutral expression, mouth closed, looking straight at the camera.",
+    "Transparent glasses only, with no glare or shadow over the eyes."
+   ],
+   "sources": [
+    {
+     "url": "https://www.government.nl/topics/identification-documents/requirements-for-photos",
+     "title": "Requirements for ID photos (Government.nl)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements",
+     "title": "Photo requirements for Dutch passports and identity cards",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "dutch passport photo",
+    "pasfoto eisen",
+    "netherlands passport photo size",
+    "dutch passport photo requirements",
+    "pasfoto paspoort 35x45"
+   ]
+  },
+  {
+   "id": "it-passport",
+   "name": "Italian passport",
+   "country": "Italy",
+   "countryCode": "IT",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Nothing in the printed-photo rules says who must take it. Check with the issuing office; many people use a photographer or booth.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "copies": 1,
+    "paper": "high-quality, high-resolution photo paper"
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Face covers 70 to 80 percent of the photo, chin to forehead.",
+    "Recent photo, at most six months old, in colour.",
+    "Even light with no flash reflections, shadows or red eyes.",
+    "Neutral expression, mouth closed, looking straight at the camera.",
+    "One photo is needed for the application."
+   ],
+   "sources": [
+    {
+     "url": "https://www.poliziadistato.it/articolo/10301",
+     "title": "Il rilascio del passaporto (Polizia di Stato)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/documenti_di_viaggio/linee-guida-foto-icao/",
+     "title": "Linee guida foto ICAO (Ministero degli Affari Esteri)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "foto passaporto italiano misure",
+    "italian passport photo",
+    "foto tessera passaporto 35x45",
+    "italian passport photo requirements"
+   ]
+  },
+  {
+   "id": "ca-passport",
+   "name": "Canada passport",
+   "country": "Canada",
+   "countryCode": "CA",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "Must be taken in person by a commercial photographer or studio, who adds their details on the back. Home prints are refused.",
+   "print": {
+    "widthMm": 50,
+    "heightMm": 70,
+    "headMinMm": 31,
+    "headMaxMm": 36,
+    "copies": 2,
+    "paper": "professionally printed on plain, high-quality photographic paper"
+   },
+   "background": {
+    "colors": [
+     "plain white",
+     "light-coloured"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Two identical, unaltered photos are required.",
+    "Photo editing software, filters and AI tools are not allowed.",
+    "Neutral expression with mouth closed.",
+    "Glasses allowed if eyes are clearly visible and lenses have no glare.",
+    "Sunglasses and tinted lenses are refused."
+   ],
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html",
+     "title": "Passport photo requirements - Canada.ca",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "canada passport photo",
+    "canada passport photo size",
+    "canadian passport photo requirements 50x70"
+   ]
+  },
+  {
+   "id": "ca-visa",
+   "name": "Canada visitor visa (TRV)",
+   "country": "Canada",
+   "countryCode": "CA",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "No photographer is required. Digital photos must not be altered. Follow the online form's own rules for upload size.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 31,
+    "headMaxMm": 36,
+    "copies": 2,
+    "paper": "quality photographic paper"
+   },
+   "background": {
+    "colors": [
+     "plain white",
+     "light-coloured"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Frame is at least 35 x 45 mm; head and top of shoulders shown.",
+    "Taken within the last six months.",
+    "Neutral expression, mouth closed.",
+    "Non-tinted glasses allowed if the frame does not cover the eyes.",
+    "If digital, the photo must not be altered in any way."
+   ],
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html",
+     "title": "Temporary Resident Visa application photograph specifications - Canada.ca",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "canada visa photo size",
+    "canada visitor visa photo requirements",
+    "canada visa photo 35x45"
+   ]
+  },
+  {
+   "id": "ca-pr",
+   "name": "Canada permanent resident card",
+   "country": "Canada",
+   "countryCode": "CA",
+   "kind": "residence",
+   "diy": "no",
+   "diyNote": "IRCC says to go to a commercial photographer or studio, even for the digital copy. Paper photos need the studio's name, address and date on the back.",
+   "print": {
+    "widthMm": 50,
+    "heightMm": 70,
+    "headMinMm": 31,
+    "headMaxMm": 36,
+    "copies": 2,
+    "paper": "professionally printed on plain, high-quality photo paper"
+   },
+   "digital": {
+    "minWidthPx": 715,
+    "minHeightPx": 1000,
+    "maxWidthPx": 2000,
+    "maxHeightPx": 2800,
+    "maxKB": 4000,
+    "kbBytes": 1000,
+    "formats": [
+     "image/jpeg"
+    ],
+    "originalOnly": true
+   },
+   "background": {
+    "colors": [
+     "plain white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Online applications take one digital photo; paper applications take two identical photos.",
+    "Photo taken no more than 12 months before you apply.",
+    "Neutral expression, mouth closed, eyes open, looking at the camera.",
+    "Photo must not be copied from another photo or altered in any way."
+   ],
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/card/photos.html",
+     "title": "Permanent resident photos - Canada.ca",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "canada pr card photo",
+    "canada permanent resident photo requirements",
+    "canada pr photo size 50x70"
+   ]
+  },
+  {
+   "id": "au-passport",
+   "name": "Australia passport",
+   "country": "Australia",
+   "countryCode": "AU",
+   "kind": "passport",
+   "diy": "yes",
+   "diyNote": "Prints must be dye-sublimation on glossy paper of at least 200 gsm, so have a photo lab print it; home printers do not meet this. A professional passport photo provider is recommended, not required; apps and online services are discouraged.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36,
+    "copies": 2,
+    "paper": "glossy, heavy-weight, dye-sublimation, 200 gsm minimum"
+   },
+   "background": {
+    "colors": [
+     "plain white",
+     "light grey"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Print width may be 35-40 mm and height 45-50 mm.",
+    "Two photos are needed, clear and unedited.",
+    "Smoothing skin, brightening the background or removing shadows can affect biometric checks.",
+    "Face forward, neutral expression, no shadows on face or background."
+   ],
+   "sources": [
+    {
+     "url": "https://www.passports.gov.au/PhotoGuidelines",
+     "title": "Passport photos | Australian Passport Office",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.passports.gov.au/sites/default/files/2024-12/CameraOperatorGuide_A4-2025_1.pdf",
+     "title": "Camera Operator Guidelines (passports.gov.au)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://uk.embassy.gov.au/lhlh/passportPhotos.html",
+     "title": "Passport photos (Australian High Commission, London)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://hcmc.vietnam.embassy.gov.au/files/hchi/passport-photo-guidelines.pdf",
+     "title": "Australian Passport Photos Guidelines (Consulate-General, Ho Chi Minh City)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "australian passport photo",
+    "australia passport photo size",
+    "australian passport photo requirements 35x45"
+   ]
+  },
+  {
+   "id": "au-visa",
+   "name": "Australia visa",
+   "country": "Australia",
+   "countryCode": "AU",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Home Affairs recommends a professional passport photo provider but does not require one.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36
+   },
+   "background": {
+    "colors": [
+     "neutral",
+     "light grey"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Recent passport photo, 45 x 35 mm, head and shoulders only, facing the camera.",
+    "Taken within the last six months, in colour, and unedited.",
+    "Background must contrast with your face.",
+    "Glasses off unless medically necessary; frames must not obscure the eyes."
+   ],
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0050.aspx",
+     "title": "Photograph - Passport (Department of Home Affairs)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "australia visa photo size",
+    "australian visa photo requirements",
+    "australia visa photo 35x45"
+   ]
+  },
+  {
+   "id": "nz-passport",
+   "name": "New Zealand passport",
+   "country": "New Zealand",
+   "countryCode": "NZ",
+   "kind": "passport",
+   "diy": "digital-only",
+   "diyNote": "Online applications take an uploaded photo; selfies are not accepted.",
+   "digital": {
+    "minWidthPx": 900,
+    "maxWidthPx": 4500,
+    "minHeightPx": 1200,
+    "maxHeightPx": 6000,
+    "aspect": 0.75,
+    "minKB": 250,
+    "maxKB": 5120,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Portrait orientation, 3:4 (4:3 on a computer screen).",
+    "Colour photo taken within the last 6 months.",
+    "Selfies are not accepted.",
+    "Use the passports.govt.nz online photo checker before uploading."
+   ],
+   "sources": [
+    {
+     "url": "https://www.passports.govt.nz/passport-photos/online-photo-checker-technical-help/",
+     "title": "Check your photo meets the technical requirements | New Zealand Passports",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "new zealand passport photo",
+    "nz passport photo requirements",
+    "nz passport online photo size pixels"
+   ]
+  },
+  {
+   "id": "cn-visa",
+   "name": "China visa",
+   "country": "China",
+   "countryCode": "CN",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Print on glossy photo paper (not matte) for the paper form; the online form takes a JPEG upload within the pixel and size limits.",
+   "print": {
+    "widthMm": 33,
+    "heightMm": 48,
+    "headMinMm": 28,
+    "headMaxMm": 33,
+    "paper": "glossy finish photo paper, not matte or plain paper"
+   },
+   "digital": {
+    "maxWidthPx": 354,
+    "maxHeightPx": 472,
+    "minKB": 40,
+    "maxKB": 120,
+    "kbBytes": 1024,
+    "formats": [
+     "image/jpeg"
+    ]
+   },
+   "background": {
+    "colors": [
+     "white",
+     "close to white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Head width 15-22 mm; no edge frame around the photo.",
+    "Taken within the last 6 months, in colour, natural tone.",
+    "Neutral expression, eyes open, lips closed, ears visible.",
+    "Head tilt at most 20 degrees sideways and 25 degrees up or down.",
+    "Glasses allowed except thick-rimmed, tinted or glare glasses."
+   ],
+   "sources": [
+    {
+     "url": "https://visaforchina.cn/SYD3_EN/qianzhengyewu/jichuzhishi/changjianwenti/355135188537315328.html",
+     "title": "Photo requirements - Chinese Visa Application Service Center",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.visaforchina.cn/MAN3_EN/qianzhengyewu/jichuzhishi/changjianwenti/164185152103256105.html",
+     "title": "How to upload the photo when filling in the online application form? - Chinese Visa Application Service Center",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "china visa photo size",
+    "china visa photo requirements",
+    "china visa photo 33x48",
+    "china visa online photo upload size"
+   ]
+  },
+  {
+   "id": "jp-visa",
+   "name": "Japan visa",
+   "country": "Japan",
+   "countryCode": "JP",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Size depends on the embassy: most say 45 x 35 mm (35 wide, 45 high), the Embassy in India says 45 x 45 mm, and US consulates also take 2 x 2 in. Check the one handling your application.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 32,
+    "headMaxMm": 36
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "forbidden"
+   },
+   "rules": [
+    "Taken within six months before you apply, front view, no hat.",
+    "Dark, busy or patterned backgrounds are not accepted.",
+    "Photos that are digitally modified are not accepted.",
+    "Write your full name and date of birth on the back.",
+    "Head height 32-36 mm where an embassy states it; not every embassy does."
+   ],
+   "sources": [
+    {
+     "url": "https://www.yu.emb-japan.go.jp/visa/Documents_List_2025/Standards_Application_Form_Photos_2025.pdf",
+     "title": "Standards for application form photo (Embassy of Japan in Serbia)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.denver.us.emb-japan.go.jp/itpr_en/visa12.html",
+     "title": "Visa photo size (Consulate-General of Japan in Denver)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.mumbai.in.emb-japan.go.jp/en/visa/photo.html",
+     "title": "Photograph Standard - Embassy of Japan in India (Mumbai)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://www.mofa.go.jp/files/000124525.pdf",
+     "title": "Visa application form to enter Japan (Ministry of Foreign Affairs)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "japan visa photo size",
+    "japan visa photo 45x35",
+    "japan visa photo requirements"
+   ]
+  },
+  {
+   "id": "ph-passport",
+   "name": "Philippines passport",
+   "country": "Philippines",
+   "countryCode": "PH",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "The photo is taken on site at your DFA appointment; do not bring your own. Wear decent attire.",
+   "background": {
+    "colors": [],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Photo, fingerprints and signature are captured at the appointment.",
+    "All applicants, of any age, must appear in person."
+   ],
+   "sources": [
+    {
+     "url": "https://shanghaipcg.dfa.gov.ph/consular-services/passport",
+     "title": "Passport - Philippine Consulate General in Shanghai (DFA)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://passport.gov.ph/faqs_2",
+     "title": "Frequently Asked Questions - DFA passport appointment system",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "philippines passport photo",
+    "philippine passport photo requirements",
+    "dfa passport photo"
+   ]
+  },
+  {
+   "id": "kr-visa",
+   "name": "South Korea visa",
+   "country": "South Korea",
+   "countryCode": "KR",
+   "kind": "visa",
+   "diy": "yes",
+   "diyNote": "Missions differ. Los Angeles and Finland set no photographer rule, but some missions (Montreal, for example) ask for a commercial photographer with the date stamped on the back. Check your mission.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 25,
+    "headMaxMm": 35
+   },
+   "background": {
+    "colors": [
+     "white",
+     "off-white",
+     "plain light"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Colour photo, plain and evenly lit background, no marks or creases.",
+    "Taken within the last 6 months, looking directly at the camera.",
+    "No sunglasses or hats, except for medical or religious reasons.",
+    "Photos matching a passport photo from the last six months may be rejected.",
+    "Some missions also accept 2 x 2 in."
+   ],
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/us-losangeles-en/brd/m_4394/view.do?seq=725383",
+     "title": "Photo Requirements for Korean Visa Application - Consulate General of Korea in Los Angeles",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://overseas.mofa.go.kr/fi-en/brd/m_9574/view.do?seq=754946",
+     "title": "Photo Requirements for a Visa - Embassy of Korea in Finland",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24317/view.do?seq=16&page=1",
+     "title": "C-3-9 Visa (Tourist visa) - Consulate General of Korea in San Francisco",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://usa.mofa.go.kr/ca-montreal-en/brd/m_4447/view.do?seq=754350",
+     "title": "F-4 Visa - Consulate General of Korea in Montreal (photographer rule)",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "korea visa photo size",
+    "south korea visa photo requirements",
+    "korean visa photo 35x45"
+   ]
+  },
+  {
+   "id": "za-passport",
+   "name": "South Africa passport",
+   "country": "South Africa",
+   "countryCode": "ZA",
+   "kind": "passport",
+   "diy": "no",
+   "diyNote": "South African missions ask for professionally taken colour photos. Check with your mission before ordering.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45,
+    "headMinMm": 29,
+    "headMaxMm": 34,
+    "copies": 4
+   },
+   "background": {
+    "colors": [
+     "white"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Full face, head and shoulders only, mouth closed.",
+    "No glasses; forehead clear of hair."
+   ],
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/japan/wp-content/uploads/sites/59/2024/08/Photograph-specifications-for-passports.pdf",
+     "title": "Photograph specifications for passports - DIRCO",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    },
+    {
+     "url": "https://dirco.gov.za/sweden/first-id-document-adult-passport/",
+     "title": "First ID Document & Adult Passport - South African Embassy Stockholm",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "south africa passport photo",
+    "south african passport photo size 35x45",
+    "south africa passport photo requirements"
+   ]
+  },
+  {
+   "id": "ae-icp",
+   "name": "UAE ICP services photo",
+   "country": "United Arab Emirates",
+   "countryCode": "AE",
+   "kind": "other",
+   "diy": "yes",
+   "diyNote": "Photo spec for UAE ICP e-services (visa and residence). Use a printed photo on high quality paper.",
+   "print": {
+    "widthMm": 35,
+    "heightMm": 45
+   },
+   "background": {
+    "colors": [
+     "white",
+     "plain light-coloured"
+    ],
+    "edit": "unspecified"
+   },
+   "rules": [
+    "Width 35-40 mm; face takes up 70-80% of the photograph.",
+    "Taken no more than 6 months ago, looking directly at the camera.",
+    "Neutral expression, eyes open and visible, no hat or sunglasses.",
+    "Both edges of the face visible, no shadows or flash reflections."
+   ],
+   "sources": [
+    {
+     "url": "https://smartservices.icp.gov.ae/echannels/web/client/manual/icao/icao_english.pdf",
+     "title": "Personal Photo Specifications - UAE ICP",
+     "checkedAt": "2026-09-28",
+     "kind": "primary"
+    }
+   ],
+   "searchTerms": [
+    "uae visa photo size",
+    "uae visa photo requirements",
+    "uae residence visa photo 4.5x3.5"
+   ]
+  }
+ ]
+}
