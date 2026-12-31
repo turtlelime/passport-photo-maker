@@ -1,0 +1,52 @@
+name: Publish site 6
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fix base build deploy
+        run: |
+          set -eux
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          import re,glob
+          f='vite.config.ts';s=open(f).read()
+          s=re.sub(r"base:\s*['\"][^'\"]*['\"]","base: '/passport-photo-maker/'",s,count=1)
+          open(f,'w').write(s)
+          f='scripts/prerender.ts';s=open(f).read()
+          if 'passport-photo-maker' not in s:
+           s=re.sub(r'(const OUT_DIR[^\n]*\n)',r'\1await (await import("node:fs/promises")).symlink(".", resolve(OUT_DIR, "passport-photo-maker")).catch(() => {});\n',s,count=1)
+           open(f,'w').write(s)
+          for f in glob.glob('src/**/*.tsx',recursive=True)+glob.glob('src/**/*.ts',recursive=True):
+           s=open(f).read();o=s
+           if 'function normalizePath' in s and 'passport-photo-maker(?=' not in s:
+            s=s.replace('function normalizePath(path: string) {','function normalizePath(path: string) { path = path.replace(/^\\/passport-photo-maker(?=\\/|$)/, "") || "/";',1)
+           s=s.replace('href="/','href="/passport-photo-maker/')
+           s=s.replace('href={`/','href={`/passport-photo-maker/')
+           s=s.replace('/passport-photo-maker/passport-photo-maker/','/passport-photo-maker/')
+           if s!=o: open(f,'w').write(s);print('patched',f)
+          PY
+          grep -rn normalizePath src/ui/App.tsx | head
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npm run build
+          test -f dist/index.html
+          rm -rf /tmp/site; mkdir -p /tmp/site
+          rsync -a --exclude passport-photo-maker dist/ /tmp/site/
+          touch /tmp/site/.nojekyll
+          git add vite.config.ts scripts/prerender.ts src
+          git commit -m 'Fix base path routing for GitHub Pages' || echo no-changes
+          git push origin HEAD:main
+          git checkout --orphan gh-pages-tmp
+          git rm -rf . >/dev/null 2>&1 || true
+          cp -a /tmp/site/. .
+          git add -A
+          git commit -m 'Deploy passport-photo-maker to GitHub Pages'
+          git push -f origin HEAD:gh-pages
