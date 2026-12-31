@@ -146,7 +146,7 @@ export function NotDiyExplainer({
 
       <p className="nd-links">
         {atHome && (
-          <a className="nd-link" href={`/documents/#${slug(doc.country)}`}>
+          <a className="nd-link" href={`/passport-photo-maker/documents/#${slug(doc.country)}`}>
             Documents from {doc.country} you can prepare yourself
           </a>
         )}

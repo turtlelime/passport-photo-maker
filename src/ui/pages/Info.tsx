@@ -31,7 +31,7 @@ export function AboutPage() {
           The dataset covers {DOCUMENTS.length} documents from {countries} countries and regions;{" "}
           {atHome} can be prepared at home and the rest cannot. Each number comes from the issuing
           authority’s own page, and each page shows the source and the date we last checked it.
-          Start from the <a href="/documents/">document index</a>.
+          Start from the <a href="/passport-photo-maker/documents/">document index</a>.
         </p>
       </Section>
       <Section title="What it cannot promise" id="limits">
@@ -47,7 +47,7 @@ export function AboutPage() {
       <Section title="Privacy" id="privacy">
         <p>
           Your photo never leaves your device. Face detection and every export run in your browser.
-          The <a href="/privacy/">privacy page</a> covers what the host logs, why there are no
+          The <a href="/passport-photo-maker/privacy/">privacy page</a> covers what the host logs, why there are no
           cookies or analytics, and what a saved project file contains.
         </p>
       </Section>
@@ -56,12 +56,12 @@ export function AboutPage() {
           The code is MIT licensed and lives in{" "}
           <a href={REPO_URL} target="_blank" rel="noreferrer">the project repository</a>. The same
           geometry runs a command line tool and a local MCP server for AI assistants that work on
-          files on your machine; <a href="/llms.txt">the agent guide</a> explains both. Found a wrong
+          files on your machine; <a href="/passport-photo-maker/llms.txt">the agent guide</a> explains both. Found a wrong
           number or a broken page? <a href={ISSUES_URL} target="_blank" rel="noreferrer">Open an issue</a>.
         </p>
         <p>
-          See also the <a href="/terms/">terms</a>, the <a href="/accessibility/">accessibility statement</a>{" "}
-          and <a href="/support/">support</a>.
+          See also the <a href="/passport-photo-maker/terms/">terms</a>, the <a href="/passport-photo-maker/accessibility/">accessibility statement</a>{" "}
+          and <a href="/passport-photo-maker/support/">support</a>.
         </p>
       </Section>
     </PageShell>

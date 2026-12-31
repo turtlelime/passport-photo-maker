@@ -94,7 +94,7 @@ export function SiteHeader({ force = false, path = "/" }: { force?: boolean; pat
   return (
     <header className="site-header">
       <div className="wrap">
-        <a href="/" className="brand" aria-label={t.homeLabel} {...toEnglish(locale)}>
+        <a href="/passport-photo-maker/" className="brand" aria-label={t.homeLabel} {...toEnglish(locale)}>
           <BrandMark />
           <span>
             Passport Photo Maker<span style={{ color: "var(--accent)" }}>.</span>
@@ -105,7 +105,7 @@ export function SiteHeader({ force = false, path = "/" }: { force?: boolean; pat
           <a className="nav-extra" href={withLocale("/print-passport-photos/", locale)}>
             {t.printShort}
           </a>
-          <a className="nav-extra" href="/about/" {...toEnglish(locale)}>
+          <a className="nav-extra" href="/passport-photo-maker/about/" {...toEnglish(locale)}>
             {t.about}
           </a>
           <a href={SUPPORT_URL} {...toEnglish(locale)}>
@@ -140,22 +140,22 @@ export function SiteFooter({ force = false, path = "/" }: { force?: boolean; pat
         <nav className="footer-links" aria-label={t.footerNav}>
           <a href={withLocale("/documents/", locale)}>{t.documents}</a>
           <a href={withLocale("/print-passport-photos/", locale)}>{t.printGuide}</a>
-          <a href="/about/" {...en}>
+          <a href="/passport-photo-maker/about/" {...en}>
             {t.about}
           </a>
-          <a href="/privacy/" {...en}>
+          <a href="/passport-photo-maker/privacy/" {...en}>
             {t.privacy}
           </a>
-          <a href="/terms/" {...en}>
+          <a href="/passport-photo-maker/terms/" {...en}>
             {t.terms}
           </a>
-          <a href="/accessibility/" {...en}>
+          <a href="/passport-photo-maker/accessibility/" {...en}>
             {t.accessibility}
           </a>
           <a href={SUPPORT_URL} {...en}>
             {t.support}
           </a>
-          <a href="/llms.txt" {...en}>
+          <a href="/passport-photo-maker/llms.txt" {...en}>
             {t.forAgents}
           </a>
         </nav>

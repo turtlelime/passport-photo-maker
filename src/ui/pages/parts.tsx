@@ -50,7 +50,7 @@ export function PageShell({
         <nav className="pg-crumbs" aria-label={t.breadcrumb}>
           <ol>
             <li>
-              <a href="/" hrefLang={locale === "en" ? undefined : "en"}>
+              <a href="/passport-photo-maker/" hrefLang={locale === "en" ? undefined : "en"}>
                 {t.home}
               </a>
             </li>

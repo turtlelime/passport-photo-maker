@@ -25,7 +25,7 @@ const DEFAULT_DOC = "us-passport";
 // prerendered page stays as it is. The prerender script has no window and loads packs itself.
 if (typeof window !== "undefined") await loadLocale(localeOf(window.location.pathname.replace(/\/*$/, "/")));
 
-function normalizePath(path: string) {
+function normalizePath(path: string) { path = path.replace(/^\/passport-photo-maker(?=\/|$)/, "") || "/";
   return path === "/" ? path : `${path.replace(/\/+$/, "")}/`;
 }
 interface Location {
@@ -47,8 +47,8 @@ function NotFound() {
       <div className="eyebrow">Page not found</div>
       <h1 className="page-title">That page is not here.</h1>
       <p className="lede">
-        Try the <a href="/">home page</a> or the{" "}
-        <a href="/documents/">list of documents</a>.
+        Try the <a href="/passport-photo-maker/">home page</a> or the{" "}
+        <a href="/passport-photo-maker/documents/">list of documents</a>.
       </p>
     </main>
   );

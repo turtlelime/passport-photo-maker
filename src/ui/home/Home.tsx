@@ -317,7 +317,7 @@ export function Home({ onUpload, onCamera, onSample, onOpenProject }: HomeProps)
           <p>
             Prices vary by store. Australia asks for a lab dye-sublimation
             print, and UK paper forms want a professional print.{" "}
-            <a href="/print-passport-photos/">Read the printing guide</a>
+            <a href="/passport-photo-maker/print-passport-photos/">Read the printing guide</a>
           </p>
         </div>
       </section>
@@ -334,7 +334,7 @@ export function Home({ onUpload, onCamera, onSample, onOpenProject }: HomeProps)
             ))}
           </ul>
           <p className="hm-more">
-            <a href="/documents/">All {DOCUMENTS.length} documents, by country</a>
+            <a href="/passport-photo-maker/documents/">All {DOCUMENTS.length} documents, by country</a>
           </p>
         </div>
       </section>
@@ -356,7 +356,7 @@ export function Home({ onUpload, onCamera, onSample, onOpenProject }: HomeProps)
           </ul>
           {noHome.length > noHomeShown.length && (
             <p className="hm-more">
-              <a href="/documents/">See all {noHome.length}</a>
+              <a href="/passport-photo-maker/documents/">See all {noHome.length}</a>
             </p>
           )}
         </div>
@@ -372,7 +372,7 @@ export function Home({ onUpload, onCamera, onSample, onOpenProject }: HomeProps)
             face data.
           </p>
           <p>
-            <a href="/privacy/">What the host does log</a>
+            <a href="/passport-photo-maker/privacy/">What the host does log</a>
           </p>
         </div>
       </section>

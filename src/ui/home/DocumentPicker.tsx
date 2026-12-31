@@ -182,7 +182,7 @@ export function DocumentPicker({ value, onChange, compact = false }: DocumentPic
       {showEmpty && (
         <p className="dp-empty">
           No match for “{typed}”. Try a country, or a document like “visa”.{" "}
-          <a href="/documents/">Browse all {DOCUMENTS.length} documents</a>
+          <a href="/passport-photo-maker/documents/">Browse all {DOCUMENTS.length} documents</a>
         </p>
       )}
       <p className="dp-sr" role="status" aria-live="polite">
@@ -210,7 +210,7 @@ export function DocumentPicker({ value, onChange, compact = false }: DocumentPic
               <small>{chipSize(doc)}</small>
             </button>
           ))}
-          <a className="dp-chip dp-chip--link" href="/documents/">
+          <a className="dp-chip dp-chip--link" href="/passport-photo-maker/documents/">
             All {DOCUMENTS.length}
           </a>
         </div>
