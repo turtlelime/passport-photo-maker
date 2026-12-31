@@ -1,0 +1,35 @@
+name: Publish site 2
+on:
+  push:
+    paths: ['**.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run publish script
+        env:
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/turtlelime/govt-form-photo-signature-resizer/115969a/.github/workflows/publish.yml -o /tmp/p.yml
+          python3 - <<'PY'
+          lines=open('/tmp/p.yml').read().splitlines()
+          i=[n for n,l in enumerate(lines) if l.strip()=='run: |'][0]
+          out=[]
+          for l in lines[i+1:]:
+           out.append(l[10:] if l.startswith('          ') else l)
+          s='\n'.join(out)+'\n'
+          s=s.replace('cp -a "$src"/. .','mkdir -p /tmp/wforig; cp -a .github/workflows/. /tmp/wforig/ 2>/dev/null || true\ncp -a "$src"/. .')
+          old='rm -f .github/workflows/publish.yml\n'
+          new='cat .github/workflows/* 2>/dev/null | head -n 200 || true\nrm -rf .github/workflows; mkdir -p .github/workflows; cp -a /tmp/wforig/. .github/workflows/ 2>/dev/null || true\n'
+          assert old in s
+          s=s.replace(old,new)
+          open('/tmp/run.sh','w').write(s)
+          PY
+          bash /tmp/run.sh
